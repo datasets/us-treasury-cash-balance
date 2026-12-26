@@ -221,7 +221,7 @@
                 "filter": "datum.day == '2023-06-01'"
               },
               {
-                "calculate": "'June 2023: $23bn'",
+                "calculate": "'2023: $23bn'",
                 "as": "lab"
               }
             ],
@@ -230,8 +230,8 @@
               "fontSize": 13,
               "fontWeight": 600,
               "color": "#6b7280",
-              "align": "right",
-              "dx": -4,
+              "align": "left",
+              "dx": 6,
               "dy": -4
             },
             "encoding": {
