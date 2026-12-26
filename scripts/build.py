@@ -44,7 +44,9 @@ assert all((day(b) - day(a)).days <= 5 for a, b in zip(days, days[1:])), 'gap'
 assert all(a['close'] == b['open'] for a, b in zip(L, L[1:])), 'a day does not open where the one before closed'
 assert all(abs(x['open'] + x['in'] - x['out'] - x['close']) <= 2 for d, x in zip(days, L) if d >= '2022-04-18'), 'deposits and withdrawals do not add up'
 f = ROOT / 'data' / 'daily.csv'
-old = {r['date']: r['closing_balance'] for r in csv.DictReader(open(f))} if f.exists() else {}
+pub = list(csv.DictReader(open(f))) if f.exists() else []
+old = {r['date']: r['closing_balance'] for r in pub}
+assert all(int(r['other_accounts']) == D[r['date']]['other'] for r in pub if r['other_accounts'] and r['date'] in D), 'other accounts changed; that column ended in April 2022'
 assert not set(old) - set(days) and sum(old[d] != str(D[d]['close']) for d in old) <= 5, 'published days gone or rewritten'
 with open(f, 'w', newline='') as h:
     w = csv.writer(h, lineterminator='\n'); w.writerow(['date', 'closing_balance', 'opening_balance', 'deposits', 'withdrawals', 'other_accounts'])

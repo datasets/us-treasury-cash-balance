@@ -1,7 +1,7 @@
 {
   "name": "us-treasury-cash-balance",
   "title": "US Treasury Cash Balance (TGA), Daily",
-  "description": "The US government had $873 billion in its main bank account on 23 December 2026. In June 2023, days before Congress suspended the debt limit, it was down to $23 billion. Every working day since 2005.",
+  "description": "The US government had $873 billion in its main bank account on 23 December 2026. On 1 June 2023, two days before the debt limit was suspended, it had $23 billion. Every working day since 2005.",
   "keywords": [
     "Treasury General Account",
     "TGA balance",
@@ -89,7 +89,7 @@
   "views": [
     {
       "name": "balance",
-      "title": "In June 2023 the US government was down to its last $23 billion in cash. In December 2026 it had $873 billion",
+      "title": "In June 2023 the US government was down to its last $23 billion in cash. On 23 December 2026 it had $873 billion",
       "description": "Balance of the US Treasury's account at the Federal Reserve at the end of each working day. It peaked at $1.8 trillion in July 2020. The low of 1 June 2023 came two days before the debt limit was suspended. On 27 October 2026 it reached $1.05 trillion, the most since March 2021.",
       "resources": [
         "daily"

@@ -4,7 +4,7 @@ url: https://datahub.io/core/us-treasury-cash-balance
 image: chart.png
 alt: Line chart of the US Treasury's cash balance each working day since 2005. It is near zero until 2008, peaks at $1.8 trillion in July 2020, falls to $23 billion in June 2023 and is $873 billion in December 2026. Source, US Treasury.
 utm_campaign: us_treasury_cash_balance
-factcheck: PENDING
+factcheck: PASS 2026-12-26 (independent agent; fixes applied)
 ---
 
 # Promotion pack: us-treasury-cash-balance
